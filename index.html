@@ -1,1 +1,190 @@
-
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dsiiIE2BUUj3Z+OnwqHbCUERkuuT+3p9z675caNxT7A='; style-src 'sha256-OQPVd+WGG86MpTO8rys2R2x3GCRlUWJLj6pyhVRobiE='; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>המצפן שלי | גרסת הדגמה</title>
+<style>:root{color-scheme:light;--ink:#10223c;--muted:#445775;--blue:#2054bb;--bg:#f1f5fc;--stroke:#d9e4f3;--pale:#edf4ff;--white:#fff;font-family:system-ui,'Arial',sans-serif;color:var(--ink);background:var(--bg)}
+*,*::before,*::after{box-sizing:border-box} body{margin:0;line-height:1.55} [hidden]{display:none!important}.wrap{max-inline-size:1040px;margin-inline:auto;padding:24px 20px 44px}.brand{display:flex;align-items:center;gap:10px;margin-block-end:14px;font-size:1.17rem}.icon{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--blue);color:#fff;font-size:1.4rem}.demo{margin-inline-start:auto}.badge,.eyebrow{font-size:.82rem;color:#264981;font-weight:700}.badge{display:inline-block;background:var(--pale);padding:4px 10px;border-radius:30px}.eyebrow{margin:0 0 6px}.notice{color:#35496b;background:#e6effe;border:1px solid #cfddf4;padding:10px 14px;border-radius:12px;margin-block-end:14px;font-size:.92rem}.card{margin-block:0 14px;border:1px solid var(--stroke);border-radius:18px;background:#fff;padding:clamp(17px,3.5vw,32px);box-shadow:0 4px 14px #14245609;min-width:0}.lede,.muted,small{color:var(--muted)}h1,h2,h3{line-height:1.25;margin-block:0 .46em;overflow-wrap:anywhere}h1{font-size:clamp(1.63rem,4vw,2.6rem);letter-spacing:-.035em}h2{font-size:1.34rem}h3{font-size:1rem;margin-block-start:20px}.lede{margin-block:0 18px}.grid{display:grid;gap:14px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.settings{margin-block:18px}.settings small{display:block;margin-block-start:6px}label{font-weight:650}input,select,textarea,button{font:inherit}input[type=text],select,textarea{display:block;width:100%;padding:9px 11px;border:1px solid #aebed6;border-radius:9px;color:var(--ink);background:#fff;min-height:44px;margin-block-start:5px}textarea{resize:vertical}button{min-height:44px;border:1px solid #bfd0e8;border-radius:10px;color:var(--ink);background:#fff;padding:7px 14px;font-weight:650;cursor:pointer}button:hover{background:#eaf2fe}.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.primary:hover{background:#184596}button:disabled{background:#e4ecf8;color:#536581;border-color:#d8e1ee;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #3569c6;outline-offset:3px}.plain{border-color:transparent;color:var(--blue)}.actions,.bar,.buttons{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.actions{margin-block-start:18px}.bar{justify-content:space-between}.questions{min-width:0}.question{border-block-end:1px solid var(--stroke);padding-block:9px 12px}.answer{margin:7px 0 0;border-radius:9px;background:var(--pale);padding:8px 10px;color:#2b476f}.placeholder{color:var(--muted);font-size:.91rem}#error{color:#a02a35;font-weight:650}progress{inline-size:100%;block-size:11px;accent-color:var(--blue);margin-block:3px 15px}.milestone-progress{accent-color:#227647;margin-block-end:2px}.goal-card{text-align:start;display:flex;align-items:flex-start;flex-direction:column;gap:8px;padding:15px;min-width:0}.goal-card strong{font-size:1.12rem;line-height:1.35}.goal-card span:last-child{font-weight:400;color:var(--muted);font-size:.95rem}.goal-card[aria-pressed=true],button[data-view][aria-pressed=true]{border-color:var(--blue);background:#e5efff;color:#173e87;box-shadow:inset 0 0 0 1px var(--blue)}.goal-title{font-size:1.2rem;color:var(--blue);font-weight:700;margin:0 0 14px}.results-top{padding-block:20px}.results-top .bar{border-block-start:1px solid var(--stroke);padding-block-start:12px}.results-top button{font-size:.9rem}.objective,.milestone{padding:9px 10px;border-radius:8px;margin-block-end:7px}.objective{background:var(--pale)}.objective small{display:block;margin-block-start:3px}.milestone{display:flex;align-items:center;gap:9px;border:1px solid var(--stroke);cursor:pointer;min-height:44px;font-size:.95rem}.milestone input{accent-color:#227647;width:17px;height:17px;flex:none}.milestone:has(input:checked){background:#e9f7ed;border-color:#b5d7bf}.milestone:has(input:checked) span{text-decoration:line-through}.summary-box{white-space:pre-wrap;background:#fef8e5;border:1px solid #f0dfaa;border-radius:12px;padding:14px}.goal-note{border-inline-start:4px solid var(--blue);padding-inline-start:10px}.closing{color:#1f509e;font-weight:650}.support{border-inline-start:4px solid #5578b4}ul{padding-inline-start:21px}li{margin-block-end:6px}#results-grid.single{grid-template-columns:1fr}.goal-title,.goal-note,.summary-box{overflow-wrap:anywhere}
+@media(max-width:760px){.three,#results-grid.two{grid-template-columns:1fr}}@media(max-width:470px){.wrap{padding:14px 11px 32px}.two{grid-template-columns:1fr}.buttons{gap:6px}.results-top button{padding-inline:8px}}
+@media print{html{background:#fff}.wrap{padding:0}.tools{display:none!important}.card{box-shadow:none;border-color:#c9d1df;padding:12px}.grid.two{grid-template-columns:1fr}.notice{border:1px solid #aebed6}.objective,.milestone,.summary-box{break-inside:avoid}.results-top{margin-block-end:8px}}
+@media print{.closing{margin-block-end:0}#plan h3,#summary h2{break-after:avoid}#plan ul,#summary{break-inside:avoid}.wrap{font-size:13px}.card{margin-block-end:9px}h3{margin-block-start:13px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="brand"><span class="icon" aria-hidden="true">✥</span><strong>המצפן שלי</strong><span class="badge demo">גרסת הדגמה</span></header>
+  <aside class="notice"><strong>לדוגמה בלבד.</strong> אין להזין פרטים או תשובות של תלמידים. ההדגמה אינה שולחת או שומרת מידע, ואינה בודקת מצוקה.</aside>
+  <noscript>כדי להפעיל את ההדגמה, פתח את קובץ ה־HTML בדפדפן עם JavaScript פעיל.</noscript>
+  <section class="card" id="welcome" aria-labelledby="intro">
+    <p class="eyebrow">שאלון קצר · מטרה אישית · מפת דרכים</p>
+    <h1 id="intro" tabindex="-1">מחשבה טובה, צעד ראשון</h1>
+    <p class="lede">עבור על ארבעה תחומים, בחר מטרה וראה איך היא הופכת לתוכנית פעולה ולסיכום אישי.</p>
+    <div class="grid two settings">
+      <label>כיתה לדוגמה<select id="grade" autocomplete="off"><option>ז׳</option><option>ח׳</option><option selected>ט׳</option><option>י׳</option><option>י״א</option><option>י״ב</option></select></label>
+      <label>תקופה לדוגמה<select id="period" autocomplete="off"><option>החודש הקרוב</option><option selected>המחצית הקרובה</option><option>שנת הלימודים</option></select></label>
+    </div>
+    <div class="actions"><button class="primary" id="start">התחל בשאלון לדוגמה</button><button id="quick">הדגמה מהירה</button><button class="plain" id="support-open">תצוגת מסך תמיכה</button></div>
+  </section>
+  <section class="card" id="quiz" aria-labelledby="domain-title" hidden>
+    <div class="bar"><span class="eyebrow" id="quiz-step"></span><button class="plain" id="fill">מלא תשובות לדוגמה</button></div>
+    <progress id="quiz-progress" max="4" value="1" aria-label="התקדמות בשאלון"></progress>
+    <h1 id="domain-title" tabindex="-1"></h1><p class="lede" id="domain-desc"></p>
+    <div id="questions"></div><p id="error" role="alert" hidden>מלא את תשובות ההדגמה לתחום זה לפני שתמשיך.</p>
+    <div class="actions"><button id="prev"></button><button class="primary" id="next"></button></div>
+  </section>
+  <section class="card" id="goals" aria-labelledby="goals-title" hidden>
+    <p class="eyebrow" id="goals-context"></p><h1 id="goals-title" tabindex="-1">שלוש מטרות לבחירה</h1>
+    <p class="lede">אלו הצעות מוכנות מראש. הן לא נוצרו בניתוח של תשובות.</p>
+    <div id="goals-list" class="grid three" role="group" aria-label="בחר מטרה לדוגמה"></div>
+    <div id="goal-edit" class="settings" hidden><label for="goal-input">דייק את ניסוח המטרה לדוגמה</label><input type="text" id="goal-input" maxlength="160" autocomplete="off" spellcheck="false" aria-describedby="goal-hint"><small id="goal-hint">השתמש בניסוח בדוי בלבד. התוכנית נשארת מבוססת על המטרה המקורית שבחרת.</small></div>
+    <div class="actions"><button id="other">הצג מטרות אחרות</button><button class="primary" id="build" disabled>פתח תוכנית וסיכום</button><button class="plain" id="goals-back">חזור</button></div>
+  </section>
+  <section id="results" aria-labelledby="results-title" hidden>
+    <div class="card results-top">
+      <p class="eyebrow" id="result-context"></p><h1 id="results-title" tabindex="-1">המטרה שלי להמשך</h1><p id="result-goal" class="goal-title"></p>
+      <div class="bar tools">
+        <div class="buttons" role="group" aria-label="תצוגת תוצאות"><button data-view="both" aria-pressed="true">תצוגה מלאה</button><button data-view="plan" aria-pressed="false">מפת דרכים</button><button data-view="summary" aria-pressed="false">סיכום אישי</button></div>
+        <div class="buttons exports"><button id="copy-all">העתק הכול</button><button id="print">הדפס / שמור כ־PDF</button><button id="restart" class="plain">התחל מחדש</button></div>
+      </div>
+    </div>
+    <div id="results-grid" class="grid two">
+      <article class="card" id="plan"><h2>מפת הדרכים שלי</h2><progress class="milestone-progress" id="milestone-progress" value="0" max="3" aria-label="התקדמות ביעדי הביניים"></progress><p class="muted" id="counter" role="status"></p>
+        <h3>יעדים מדידים <bdi>(SMART)</bdi></h3><div id="objectives"></div>
+        <h3>יעדי ביניים לסימון</h3><div id="milestones"></div>
+        <h3>מה יעזור לי ביום־יום</h3><ul id="tips"></ul>
+        <p class="closing">בחר צעד אחד קטן שאפשר להתחיל בו השבוע.</p>
+      </article>
+      <article class="card" id="summary"><h2>סיכום תקופה אישי</h2>
+        <p class="muted">רפלקציה לדוגמה בגוף ראשון, על כל ארבעת התחומים.</p>
+        <div class="summary-box" id="summary-text"></div><div id="editor" hidden><label for="summary-input">ערוך את הסיכום לדוגמה</label><textarea id="summary-input" rows="9" maxlength="2000" autocomplete="off" spellcheck="false"></textarea></div>
+        <p class="goal-note"><strong>המטרה שבחרתי:</strong> <span id="summary-goal"></span></p>
+        <div class="buttons tools"><button class="plain" id="edit">ערוך סיכום</button><button id="copy-summary">העתק סיכום</button></div>
+      </article>
+    </div>
+    <div id="copy-fallback" class="card tools" hidden><label for="copy-text">העתקה ידנית</label><p class="muted">אם הדפדפן לא מאפשר העתקה אוטומטית, אפשר להעתיק את הטקסט המסומן.</p><textarea readonly rows="6" id="copy-text"></textarea></div>
+    <p id="status" class="muted tools" role="status"></p>
+  </section>
+  <section class="card support" id="support" aria-labelledby="support-title" hidden>
+    <p class="eyebrow">תצוגה יזומה · ללא בדיקת מצוקה</p><h1 id="support-title" tabindex="-1">איך יכול להיראות מסך תמיכה</h1>
+    <p>זהו מסך לדוגמה בלבד. הוא לא הופעל בעקבות תשובה, ואיש לא מקבל התראה.</p>
+    <p>אם אתה רוצה לדבר עם מישהו על קושי אמיתי, אפשר לפנות למבוגר שאתה סומך עליו, למחנך או ליועץ בבית הספר.</p>
+    <button id="support-back">חזור לפתיחה</button>
+  </section>
+</main>
+<script>'use strict';
+const domains = [
+ ['דת, אמונה וערכים','התבונן באמונה, בערכים ובהרגלים שנותנים לך משמעות.',[
+ ['איזה ערך או מצווה חשובים לך במיוחד והיית רוצה לתת להם יותר מקום בתקופה הקרובה?','חשוב לי לנהוג ביושר ולכבד את ההורים והחברים שלי.'],
+ ['מתי לאחרונה הרגשת גאווה בהתנהגות הערכית שלך או חיבור אמיתי למשהו גדול ממך?','שמחתי כשעזרתי לחבר חדש להשתלב בכיתה.'],
+ ['איזה הרגל קטן וחיובי (בין אדם למקום או בין אדם לחברו) היית רוצה לאמץ?','אני רוצה להתחיל את הבוקר בכמה דקות שקטות.']]],
+ ['עמל, מאמץ, סדר וארגון','בדוק איך אתה לומד, מנהל זמן ומתמודד עם דחיינות.',[
+ ['מה הכי מקשה עליך כשאתה צריך לשבת ללמוד או להתארגן למבחן?','הטלפון מסיח את דעתי בזמן הלמידה.'],
+ ['באיזה מקצוע או משימה אתה מרגיש שאם תשקיע קצת יותר סדר והתמדה, תראה שינוי גדול?','במתמטיקה אני מצליח יותר כשאני מתרגל מראש.'],
+ ['איך נראה סדר היום שלך אחרי בית הספר, ומה היית רוצה לשפר בו?','אני נזכר בשיעורי הבית רק בערב. הייתי רוצה לקבוע שעת התחלה.']]],
+ ['יחסים חברתיים ובין־אישיים','חשוב על הקשר שלך עם החברים לכיתה ועם צוות המורים.',[
+ ['איך היית מתאר את המקום שלך בכיתה ובחברה? יש משהו שהיית רוצה לשפר?','יש לי חברים טובים, ואני רוצה להשתתף יותר בשיחות בכיתה.'],
+ ['איך הקשר שלך עם המורים? יש מורה שהיית רוצה לשפר מולו את התקשורת?','אני רוצה להרגיש בנוח לשאול כשאני לא מבין משהו.'],
+ ['איזה סוג של חבר היית רוצה להיות עבור הסובבים אותך בתקופה הקרובה?','אני רוצה להקשיב יותר וליזום מפגשים עם חברים.']]],
+ ['היבטים רגשיים והתנהגותיים בלמידה','שים לב למה שמקשה עליך ומה עוזר לך לחזור להתרכז.',[
+ ['מה גורם לך להרגיש לחץ, תסכול או איבוד ריכוז במהלך יום הלימודים?','לפני מבחנים גדולים אני מרגיש לחוץ.'],
+ ['כשמשהו לא מצליח לך בכיתה או במבחן, איך אתה בדרך כלל מגיב ומה היה עוזר לך להגיב אחרת?','אני מתייאש מהר. הייתי רוצה לעצור ולבדוק מה אפשר לתקן.'],
+ ['מה עוזר לך להירגע ולהחזיר לעצמך מוטיבציה כשקשה לך?','שיחה עם חבר או הליכה קצרה עוזרות לי להתמקד מחדש.']]]
+];
+// Each prepared goal supplies its own sample plan rather than simulating analysis.
+const batches = [
+ [
+ ['עמל, סדר וארגון','לבנות שגרת למידה בלי הסחות דעת','להתחיל מוקדם יותר ולפנות זמן קבוע לתרגול מרוכז.',
+ [['להקדים את ההכנה למבחן','להתחיל לפחות שלושה ימים לפני המבחן הבא.'],['לתרגל בלי הטלפון לידך','להשלים שני פרקי תרגול של 25 דקות בכל שבוע במשך שבועיים.']],
+ ['לקבוע שני זמני תרגול ביומן.','לנסות שני פרקי למידה בלי הטלפון.','לבדוק אילו זמנים עבדו ולהתאים את הלו״ז.'],['הכן מראש תרגיל אחד שממנו תתחיל.','הנח את הטלפון בחדר אחר בזמן התרגול.','תן לעצמך הפסקה של חמש דקות אחרי כל פרק.']],
+ ['ערכים וחברה','להשתתף יותר ולבקש עזרה בכיתה','להביא את הקול שלך לשיחה ולפנות למורה כשאתה צריך.',
+ [['להביע דעה קצרה בכיתה','להשתתף פעם בשבוע במשך שלושה שבועות.'],['לבקש עזרה כשמשהו לא ברור','להכין ולשאול שתי שאלות עד סוף השבוע השני.']],
+ ['להכין מראש משפט אחד לדיון.','לשאול מורה שאלה שהכנת.','לבדוק מה עזר לך לקחת חלק בשיחה.'],['כתוב שאלה בשוליים כשמשהו לא ברור.','תוכל לתרגל משפט עם חבר לפני הדיון.','אם קשה לשאול מול כולם, נסה אחרי השיעור.']],
+ ['רגש וארגון','להגיע מוכן ורגוע יותר למבחן','לשלב הכנה מדורגת עם שגרה קצרה בתחילת המבחן.',
+ [['להכין תוכנית חזרה','לחלק את החומר לשלושה נושאים יומיים לפני המבחן הבא.'],['לתרגל פתיחה בקצב נוח','לנסות פעמיים להתחיל משאלה מוכרת במבחן תרגול.']],
+ ['לבחור נושאים לתרגול.','לעשות תרגול קצר עם מדידת זמן.','לבדוק אחרי המבחן מה עזר לך להתחיל.'],['הכן את הציוד ערב קודם.','קרא את ההוראות לפני שתבחר שאלה.','אם נתקעת, סמן את השאלה וחזור אליה בסוף.']]
+ ],[
+ ['סדר וארגון','להתחיל מטלות מוקדם יותר','לחלק מטלה גדולה לצעדים קטנים שקל להתחיל.',
+ [['להתחיל מטלה ביום קבלתה','לבחור משימת פתיחה אחת בשתי המטלות הבאות.'],['להשלים טיוטה לפני המועד','להשאיר לפחות יום אחד לתיקונים בשתי המטלות הבאות.']],
+ ['לכתוב שלושה צעדים למטלה.','להקדיש עשר דקות לצעד הראשון.','להשאיר יום לבדיקה לפני הגשה.'],['התחל מסעיף קצר.','כתוב לעצמך מה יהיה הצעד הבא.','בדוק מה חסר לפני שאתה מגיש.']],
+ ['דת, אמונה וערכים','לתת מקום לערך של עזרה לזולת','לתרגם ערך שחשוב לך למעשה קטן וקבוע.',
+ [['לעזור בדרך אחת מעשית','לבחור מעשה עזרה אחד בכל שבוע במשך שלושה שבועות.'],['להתבונן במה שעבד','לכתוב משפט אחד על כל מעשה בסיום השבוע.']],
+ ['לבחור למי אפשר להציע עזרה.','לבצע מעשה קטן ולשים לב לתגובה.','לבחור הרגל אחד שתרצה לשמור.'],['שאל מה יעזור במקום להניח.','בחר מעשה שאפשר לבצע בלי להבטיח יותר מדי.','השאר זמן להקשיב לתשובה.']],
+ ['חברה ולמידה','ללמוד עם חבר ולהסביר בקול','לנסות תרגול משותף ולבדוק מה כל אחד הבין.',
+ [['לתרגל יחד לפני מבחן','לקבוע שני מפגשים בני 20 דקות עד למבחן הבא.'],['לבדוק מה למדת','להסביר תרגיל אחד בקול בסוף כל מפגש.']],
+ ['לקבוע זמן ונושא עם חבר.','להכין מראש תרגיל אחד לכל מפגש.','לסכם מה דורש עוד תרגול.'],['התחל מחומר ששניכם מכירים.','התחלף עם החבר בתפקיד המסביר.','כתוב שאלה אחת שנשארה פתוחה.']]
+ ]
+];
+const sample = 'בתקופה האחרונה שמתי לב מה חשוב לי בבית הספר. בערכים ובאמונה אני רוצה לפעול ביושר, לכבד אחרים ולהתחיל את היום בצורה מכוונת יותר. בלימודים גיליתי שכאשר אני קובע זמן לתרגול ומרחיק את הטלפון, קל לי יותר להתמיד.\n\nמבחינה חברתית אני מעריך את הקשר עם החברים שלי ורוצה להשתתף יותר ולבקש מהמורים עזרה כשצריך. כשאני מרגיש לחץ בלמידה, אני רוצה לעצור לרגע, לבדוק מה אפשר לעשות עכשיו ולהתקדם צעד אחד בכל פעם.';
+const label = 'המצפן שלי | תוצר הדגמה בלבד';
+const $ = id => document.getElementById(id);
+const screens = {welcome:'intro',quiz:'domain-title',goals:'goals-title',results:'results-title',support:'support-title'};
+const initial = () => ({step:0,filled:domains.map(()=>false),batch:0,chosen:-1,quick:false,goal:'',summary:'',editing:false,done:[false,false,false],view:'both',context:''});
+let state = initial();
+function el(tag, text='', cls='') { const node=document.createElement(tag); node.textContent=text; if(cls) node.className=cls; return node; }
+function show(key){ for(const id of Object.keys(screens)) $(id).hidden=id!==key; window.scrollTo(0,0); $(screens[key]).focus({preventScroll:true}); }
+const click = (id,fn) => $(id).addEventListener('click',fn);
+function context(){return `דוגמה · כיתה ${$('grade').value} · ${$('period').value}`;}
+function renderQuiz(){
+ const [title,desc,pairs]=domains[state.step];
+ $('quiz-step').textContent=`תחום ${state.step+1} מתוך ${domains.length}`; $('quiz-progress').value=state.step+1;
+ $('domain-title').textContent=title; $('domain-desc').textContent=desc; $('error').hidden=true;
+ $('fill').textContent=state.filled[state.step]?'תשובות לדוגמה מוצגות':'מלא תשובות לדוגמה';
+ $('questions').replaceChildren(...pairs.map(([q,a],i)=>{
+  const block=el('div','','question'); block.append(el('strong',`${i+1}. ${q}`));
+  block.append(state.filled[state.step]?el('p',a,'answer'):el('p','כאן תופיע תשובה לדוגמה','placeholder')); return block;
+ }));
+ $('prev').textContent=state.step===0?'חזור לפתיחה':'לתחום הקודם'; $('next').textContent=state.step===3?'למטרות לדוגמה':'לתחום הבא';
+}
+function start(quick){state=initial(); state.context=context(); state.quick=quick; if(quick){state.filled.fill(true); openGoals();}else{renderQuiz();show('quiz');}}
+click('start',()=>start(false)); click('quick',()=>start(true));
+click('support-open',()=>show('support')); click('support-back',()=>show('welcome'));
+click('fill',()=>{state.filled[state.step]=true; renderQuiz();});
+click('prev',()=>{if(state.step===0){show('welcome');return;} state.step--;renderQuiz();show('quiz');});
+click('next',()=>{if(!state.filled[state.step]){$('error').hidden=false;return;} if(state.step===3){openGoals();return;} state.step++;renderQuiz();show('quiz');});
+function openGoals(){
+ state.chosen=-1; $('goal-input').value=''; $('goal-edit').hidden=true; $('build').disabled=true;
+ $('goals-context').textContent=state.context;
+ const buttons=batches[state.batch].map(([tag,title,desc],i)=>{
+  const button=el('button','','goal-card'); button.setAttribute('aria-pressed','false');
+  button.append(el('span',tag,'badge'),el('strong',title),el('span',desc));
+  button.addEventListener('click',()=>{
+   state.chosen=i; buttons.forEach((btn,j)=>btn.setAttribute('aria-pressed',String(i===j)));
+   $('goal-input').value=title; $('goal-edit').hidden=false; $('build').disabled=false;
+  }); return button;
+ }); $('goals-list').replaceChildren(...buttons); show('goals');
+}
+click('other',()=>{state.batch=(state.batch+1)%batches.length;openGoals();});
+click('goals-back',()=>{if(state.quick){show('welcome');}else{renderQuiz();show('quiz');}});
+const timing=['שבוע ראשון','שבוע שני','בהמשך התקופה'];
+function source(){return batches[state.batch][state.chosen];}
+function updateCounter(){const count=state.done.filter(Boolean).length; $('milestone-progress').value=count; $('counter').textContent=`${count} מתוך ${state.done.length} יעדי ביניים הושלמו`;}
+function view(mode){state.view=mode; for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',String(b.dataset.view===mode));$('plan').hidden=mode==='summary';$('summary').hidden=mode==='plan';$('results-grid').classList.toggle('single',mode!=='both');}
+for(const b of document.querySelectorAll('[data-view]'))b.addEventListener('click',()=>view(b.dataset.view));
+function saveEdit(){if(!state.editing)return;state.summary=$('summary-input').value;$('summary-text').textContent=state.summary;$('summary-text').hidden=false;$('editor').hidden=true;$('edit').textContent='ערוך סיכום';state.editing=false;}
+click('edit',()=>{if(state.editing){saveEdit();return;}state.editing=true;$('summary-input').value=state.summary;$('summary-text').hidden=true;$('editor').hidden=false;$('edit').textContent='שמור עריכה';$('summary-input').focus();});
+click('build',()=>{
+ if(state.chosen<0)return;
+ const [,title,,objectives,milestones,tips]=source(); state.goal=$('goal-input').value.trim()||title; state.summary=sample;
+ state.done.fill(false); state.editing=false; $('result-context').textContent=state.context;
+ $('result-goal').textContent=state.goal; $('summary-goal').textContent=state.goal; $('summary-text').textContent=state.summary;
+ $('editor').hidden=true; $('summary-text').hidden=false; $('edit').textContent='ערוך סיכום'; $('status').textContent=''; $('copy-fallback').hidden=true;
+ $('objectives').replaceChildren(...objectives.map(([text,metric])=>{const box=el('div','','objective');box.append(el('strong',text),el('small',`מדד הצלחה: ${metric}`));return box;}));
+ $('milestones').replaceChildren(...milestones.map((text,i)=>{const row=el('label','','milestone');const cb=el('input');cb.type='checkbox';cb.addEventListener('change',()=>{state.done[i]=cb.checked;updateCounter();});row.append(cb,el('span',`${timing[i]}: ${text}`));return row;}));
+ $('tips').replaceChildren(...tips.map(text=>el('li',text))); updateCounter(); view('both'); show('results');
+});
+function summaryCopy(){return `סיכום תקופה אישי\n${state.summary}\n\nהמטרה שבחרתי: ${state.goal}`;}
+async function copy(text){
+ $('copy-fallback').hidden=true;$('status').textContent='';
+ try{ await navigator.clipboard.writeText(text); $('status').textContent='הטקסט הועתק ללוח.'; }
+ catch{ $('copy-text').value=text; $('copy-fallback').hidden=false; $('copy-text').focus(); $('copy-text').select(); }
+}
+click('copy-summary',()=>{saveEdit();copy(`${label}\n\n${summaryCopy()}`);});
+click('copy-all',()=>{saveEdit(); const [,,,objs,marks,tips]=source(); copy([label,state.context,`המטרה: ${state.goal}`,`יעדים מדידים\n${objs.map(([t,m])=>`• ${t}: ${m}`).join('\n')}`,`יעדי ביניים\n${marks.map((t,i)=>`• ${timing[i]}: ${t}${state.done[i]?' (הושלם)':''}`).join('\n')}`,`המלצות\n${tips.map(t=>`• ${t}`).join('\n')}`,summaryCopy()].join('\n\n'));});
+click('print',()=>{saveEdit();window.print();});
+window.addEventListener('beforeprint',()=>{if(!$('results').hidden)saveEdit();});
+click('restart',()=>{state=initial();$('grade').selectedIndex=2;$('period').selectedIndex=1;for(const id of ['summary-input','goal-input','copy-text'])$(id).value=''; for(const id of ['summary-text','result-goal','summary-goal','status'])$(id).textContent='';show('welcome');});
+</script>
+</body>
+</html>
